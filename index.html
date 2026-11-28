@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ÁTOMO — Estudio de Luz 3D | Color, switched on</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- FILTROS DE COLECCIÓN SIN JAVASCRIPT (CSS RADIO HACK) -->
+  <input type="radio" name="filtro-coleccion" id="filter-all" class="filter-radio" checked />
+  <input type="radio" name="filtro-coleccion" id="filter-mesa" class="filter-radio" />
+  <input type="radio" name="filtro-coleccion" id="filter-colgante" class="filter-radio" />
+
+  <!-- INTERRUPTOR MODO ENCENDIDO / APAGADO SIN JS -->
+  <input type="checkbox" id="light-switch" class="light-switch-checkbox" checked />
+
+  <!-- HEADER / NAVEGACIÓN -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="ÁTOMO Inicio">
+        <span class="logo-mark">ÁTOMO</span>
+        <span class="logo-sub">ESTUDIO DE LUZ 3D</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-burger" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav">
+        <a href="#coleccion" class="nav-link">Colección 01</a>
+        <a href="#manifiesto" class="nav-link">Identidad</a>
+        <a href="#fichas" class="nav-link">Fichas Técnicas</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <label for="light-switch" class="switch-pill" title="Encender o apagar ambiente">
+          <span class="switch-dot"></span>
+          <span class="switch-text-on">ON</span>
+          <span class="switch-text-off">OFF</span>
+        </label>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO PRINCIPAL -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge anim-pop-in">
+          <span class="badge-dot"></span>
+          <span>COLECCIÓN 01 · EDICIONES LIMITADAS DE COLOR</span>
+        </div>
+
+        <h1 class="hero-title anim-slide-up">
+          <span class="line-reveal">Color,</span>
+          <span class="line-reveal accent-lime">switched on.</span>
+        </h1>
+
+        <p class="hero-lead anim-fade-in">
+          Lámparas y veladores de interior de diseño <strong>Mid-century en clave dopamina</strong>, impresos en 3D con textura estriada y paletas cromáticas de alto contraste.
+        </p>
+
+        <div class="hero-actions anim-slide-up-delay">
+          <a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Quiero%20consultar%20por%20la%20Colecci%C3%B3n%2001%20de%20l%C3%A1mparas%203D." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <span>Pedir por WhatsApp</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+          <a href="#coleccion" class="btn btn-outline">Explorar modelos</a>
+        </div>
+
+        <div class="hero-specs-strip anim-fade-in">
+          <div class="spec-chip">
+            <span class="spec-label">MATERIAL</span>
+            <span class="spec-val">PLA impreso 3D</span>
+          </div>
+          <div class="spec-chip">
+            <span class="spec-label">LUZ</span>
+            <span class="spec-val">E27 · Cálida incluida</span>
+          </div>
+          <div class="spec-chip">
+            <span class="spec-label">SERIE</span>
+            <span class="spec-val">Numerada / 50</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ESCAPARATE GEOMÉTRICO DOPAMINA (INSPIRADO EN LA IDENTIDAD VISUAL) -->
+      <div class="hero-showcase anim-float-in">
+        <div class="bento-artboard">
+          <div class="art-cell cell-porcini">
+            <div class="lamp-silhouette sil-porcini">
+              <div class="cap"></div>
+              <div class="stem"></div>
+            </div>
+            <span class="cell-tag">ATM-001</span>
+          </div>
+
+          <div class="art-cell cell-orbita">
+            <div class="lamp-silhouette sil-orbita">
+              <div class="cord"></div>
+              <div class="shade"></div>
+            </div>
+            <span class="cell-tag">ATM-002</span>
+          </div>
+
+          <div class="art-cell cell-gemini">
+            <div class="lamp-silhouette sil-gemini">
+              <div class="top-lobe"></div>
+              <div class="bot-lobe"></div>
+            </div>
+            <span class="cell-tag">ATM-004</span>
+          </div>
+
+          <div class="art-cell cell-nimbo">
+            <div class="lamp-silhouette sil-nimbo">
+              <div class="cloud-top"></div>
+              <div class="cobalt-base"></div>
+            </div>
+            <span class="cell-tag">ATM-005</span>
+          </div>
+
+          <div class="art-cell cell-saturno">
+            <div class="lamp-silhouette sil-saturno">
+              <div class="tier t1"></div>
+              <div class="tier t2"></div>
+              <div class="tier t3"></div>
+            </div>
+            <span class="cell-tag">ATM-003</span>
+          </div>
+
+          <div class="art-cell cell-atomo-eye">
+            <div class="pupil-ring">
+              <div class="pupil-core"></div>
+            </div>
+          </div>
+        </div>
+        <p class="artboard-caption">La luz no es una sola forma: es una colección de colores.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CINTA CINÉTICA MARQUEE -->
+  <div class="marquee-banner" aria-hidden="true">
+    <div class="marquee-track">
+      <span>ÁTOMO · ESTUDIO DE LUZ 3D</span>
+      <span class="dot-sep">●</span>
+      <span>PORCINI · ÓRBITA · SATURNO · GEMINI · NIMBO</span>
+      <span class="dot-sep">●</span>
+      <span>COLOR, SWITCHED ON</span>
+      <span class="dot-sep">●</span>
+      <span>MID CENTURY EN CLAVE DOPAMINA</span>
+      <span class="dot-sep">●</span>
+      <span>ÁTOMO · ESTUDIO DE LUZ 3D</span>
+      <span class="dot-sep">●</span>
+      <span>PORCINI · ÓRBITA · SATURNO · GEMINI · NIMBO</span>
+      <span class="dot-sep">●</span>
+      <span>COLOR, SWITCHED ON</span>
+      <span class="dot-sep">●</span>
+      <span>MID CENTURY EN CLAVE DOPAMINA</span>
+      <span class="dot-sep">●</span>
+    </div>
+  </div>
+
+  <!-- CATÁLOGO COLECCIÓN 01 -->
+  <section id="coleccion" class="collection-section">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <span class="eyebrow">CATÁLOGO · COLECCIÓN 01</span>
+          <h2 class="section-title">Piezas que encienden el espacio</h2>
+        </div>
+
+        <div class="filter-controls" role="tablist" aria-label="Filtrar lámparas">
+          <label for="filter-all" class="filter-btn btn-all">Todas (05)</label>
+          <label for="filter-mesa" class="filter-btn btn-mesa">De Mesa (03)</label>
+          <label for="filter-colgante" class="filter-btn btn-colgante">Colgantes (02)</label>
+        </div>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- PRODUCTO 1: PORCINI -->
+        <article class="product-card card-mesa" style="--card-accent: #FF3B1F; --card-glow: rgba(255, 166, 43, 0.45);">
+          <div class="card-top-meta">
+            <span class="sku">[ATM-001] · MESA</span>
+            <span class="edition-tag">EDICIÓN / 50</span>
+          </div>
+
+          <div class="card-visual">
+            <div class="glow-aura"></div>
+            <div class="lamp-render render-porcini">
+              <div class="porcini-dome"></div>
+              <div class="porcini-base"></div>
+              <div class="porcini-cable"></div>
+            </div>
+            <div class="callout callout-top">
+              <span class="callout-line"></span>
+              <div>
+                <small>PANTALLA</small>
+                <strong>Ámbar estriado</strong>
+              </div>
+            </div>
+            <div class="callout callout-bot">
+              <span class="callout-line"></span>
+              <div>
+                <small>BASE</small>
+                <strong>Naranja Porcini</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>PORCINI</h3>
+              <span class="lamp-type">Velador</span>
+            </div>
+            <p class="card-desc">
+              Lámpara de mesa con forma de hongo combinado: cúpula cálida traslúcida y pie robusto estriado con interruptor a tono.
+            </p>
+            <div class="card-specs">
+              <div><span>MEDIDAS</span><strong>AL 32 × Ø 24 cm</strong></div>
+              <div><span>MATERIAL</span><strong>PLA impreso 3D</strong></div>
+              <div><span>LUZ</span><strong>E27 · cálida</strong></div>
+            </div>
+            <a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Me%20interesa%20la%20l%C3%A1mpara%20de%20mesa%20PORCINI%20%5BATM-001%5D." target="_blank" rel="noopener noreferrer" class="card-cta">
+              <span>Consultar por PORCINI</span>
+              <span class="cta-arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PRODUCTO 2: ÓRBITA -->
+        <article class="product-card card-colgante" style="--card-accent: #D4F01E; --card-glow: rgba(212, 240, 30, 0.45);">
+          <div class="card-top-meta">
+            <span class="sku">[ATM-002] · COLGANTE</span>
+            <span class="edition-tag">EDICIÓN / 50</span>
+          </div>
+
+          <div class="card-visual">
+            <div class="glow-aura"></div>
+            <div class="lamp-render render-orbita">
+              <div class="orbita-wire"></div>
+              <div class="orbita-cap"></div>
+              <div class="orbita-body"></div>
+            </div>
+            <div class="callout callout-top">
+              <span class="callout-line"></span>
+              <div>
+                <small>FLORÓN</small>
+                <strong>Negro mate</strong>
+              </div>
+            </div>
+            <div class="callout callout-bot">
+              <span class="callout-line"></span>
+              <div>
+                <small>PANTALLA</small>
+                <strong>Verde Lima</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>ÓRBITA</h3>
+              <span class="lamp-type">Colgante</span>
+            </div>
+            <p class="card-desc">
+              Colgante de silueta orgánica acanalada en verde ácido que proyecta un baño de luz vibrante y envolvente.
+            </p>
+            <div class="card-specs">
+              <div><span>MEDIDAS</span><strong>AL 20 × Ø 34 cm</strong></div>
+              <div><span>MATERIAL</span><strong>PLA impreso 3D</strong></div>
+              <div><span>LUZ</span><strong>E27 · cálida</strong></div>
+            </div>
+            <a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Me%20interesa%20la%20l%C3%A1mpara%20colgante%20%C3%93RBITA%20%5BATM-002%5D." target="_blank" rel="noopener noreferrer" class="card-cta">
+              <span>Consultar por ÓRBITA</span>
+              <span class="cta-arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PRODUCTO 3: SATURNO -->
+        <article class="product-card card-colgante" style="--card-accent: #FF3B1F; --card-glow: rgba(255, 59, 31, 0.45);">
+          <div class="card-top-meta">
+            <span class="sku">[ATM-003] · COLGANTE</span>
+            <span class="edition-tag">EDICIÓN / 50</span>
+          </div>
+
+          <div class="card-visual">
+            <div class="glow-aura"></div>
+            <div class="lamp-render render-saturno">
+              <div class="saturno-wire"></div>
+              <div class="saturno-ring r1"></div>
+              <div class="saturno-ring r2"></div>
+              <div class="saturno-ring r3"></div>
+            </div>
+            <div class="callout callout-top">
+              <span class="callout-line"></span>
+              <div>
+                <small>CABLE</small>
+                <strong>1,5 m textil</strong>
+              </div>
+            </div>
+            <div class="callout callout-bot">
+              <span class="callout-line"></span>
+              <div>
+                <small>PANTALLA</small>
+                <strong>Rojo Bermellón</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>SATURNO</h3>
+              <span class="lamp-type">Colgante</span>
+            </div>
+            <p class="card-desc">
+              Colgante escalonado de tres volúmenes superpuestos que tamizan la luz entre sus anillos arquitectónicos.
+            </p>
+            <div class="card-specs">
+              <div><span>MEDIDAS</span><strong>AL 25 × Ø 38 cm</strong></div>
+              <div><span>MATERIAL</span><strong>PLA impreso 3D</strong></div>
+              <div><span>LUZ</span><strong>E27 · cálida</strong></div>
+            </div>
+            <a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Me%20interesa%20la%20l%C3%A1mpara%20colgante%20SATURNO%20%5BATM-003%5D." target="_blank" rel="noopener noreferrer" class="card-cta">
+              <span>Consultar por SATURNO</span>
+              <span class="cta-arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PRODUCTO 4: GEMINI -->
+        <article class="product-card card-mesa" style="--card-accent: #FF9E1B; --card-glow: rgba(255, 158, 27, 0.5);">
+          <div class="card-top-meta">
+            <span class="sku">[ATM-004] · MESA</span>
+            <span class="edition-tag">EDICIÓN / 50</span>
+          </div>
+
+          <div class="card-visual">
+            <div class="glow-aura"></div>
+            <div class="lamp-render render-gemini">
+              <div class="gemini-lobe top"></div>
+              <div class="gemini-waist"></div>
+              <div class="gemini-lobe bottom"></div>
+            </div>
+            <div class="callout callout-top">
+              <span class="callout-line"></span>
+              <div>
+                <small>CUERPO</small>
+                <strong>Doble esfera</strong>
+              </div>
+            </div>
+            <div class="callout callout-bot">
+              <span class="callout-line"></span>
+              <div>
+                <small>TONO</small>
+                <strong>Mandarina Solar</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>GEMINI</h3>
+              <span class="lamp-type">Velador</span>
+            </div>
+            <p class="card-desc">
+              Dos volúmenes gemelos apilados en equilibrio simétrico; al encenderse irradia un resplandor ámbar continuo de 360°.
+            </p>
+            <div class="card-specs">
+              <div><span>MEDIDAS</span><strong>AL 28 × Ø 26 cm</strong></div>
+              <div><span>MATERIAL</span><strong>PLA impreso 3D</strong></div>
+              <div><span>LUZ</span><strong>E27 · cálida</strong></div>
+            </div>
+            <a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Me%20interesa%20la%20l%C3%A1mpara%20de%20mesa%20GEMINI%20%5BATM-004%5D." target="_blank" rel="noopener noreferrer" class="card-cta">
+              <span>Consultar por GEMINI</span>
+              <span class="cta-arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PRODUCTO 5: NIMBO -->
+        <article class="product-card card-mesa" style="--card-accent: #2454FF; --card-glow: rgba(255, 241, 208, 0.5);">
+          <div class="card-top-meta">
+            <span class="sku">[ATM-005] · MESA</span>
+            <span class="edition-tag">EDICIÓN / 50</span>
+          </div>
+
+          <div class="card-visual">
+            <div class="glow-aura"></div>
+            <div class="lamp-render render-nimbo">
+              <div class="nimbo-cloud"></div>
+              <div class="nimbo-pedestal"></div>
+            </div>
+            <div class="callout callout-top">
+              <span class="callout-line"></span>
+              <div>
+                <small>PANTALLA</small>
+                <strong>Ópalo estriado</strong>
+              </div>
+            </div>
+            <div class="callout callout-bot">
+              <span class="callout-line"></span>
+              <div>
+                <small>BASE</small>
+                <strong>Azul Cobalto</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>NIMBO</h3>
+              <span class="lamp-type">Velador</span>
+            </div>
+            <p class="card-desc">
+              Pantalla en forma de nube sobre base cilíndrica azul cobalto intenso; contraste gráfico puro para bibliotecas y mesas de luz.
+            </p>
+            <div class="card-specs">
+              <div><span>MEDIDAS</span><strong>AL 24 × Ø 30 cm</strong></div>
+              <div><span>MATERIAL</span><strong>PLA impreso 3D</strong></div>
+              <div><span>LUZ</span><strong>E27 · cálida</strong></div>
+            </div>
+            <a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Me%20interesa%20la%20l%C3%A1mpara%20de%20mesa%20NIMBO%20%5BATM-005%5D." target="_blank" rel="noopener noreferrer" class="card-cta">
+              <span>Consultar por NIMBO</span>
+              <span class="cta-arrow">→</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- IDENTIDAD Y SISTEMA DE OBJETOS -->
+  <section id="manifiesto" class="identity-section">
+    <div class="container">
+      <div class="identity-grid">
+        <div class="identity-copy">
+          <span class="eyebrow eyebrow-light">IDENTIDAD DE SISTEMA</span>
+          <h2 class="section-title text-cream">Del objeto a un sistema con un mismo lenguaje.</h2>
+          <p class="identity-text">
+            Cada pieza <strong>ÁTOMO</strong> nace del cruce entre las siluetas icónicas del diseño industrial de mediados de siglo y la precisión aditiva de la impresión 3D contemporánea.
+          </p>
+          <ul class="identity-list">
+            <li>
+              <span class="list-bullet bg-lime"></span>
+              <div>
+                <strong>Textura estriada acústica y lumínica:</strong> difunde la luz cálida evitando deslumbramientos y resaltando cada capa de impresión.
+              </div>
+            </li>
+            <li>
+              <span class="list-bullet bg-red"></span>
+              <div>
+                <strong>Paletas en clave dopamina:</strong> ciruela profundo, bermellón, verde lima, azul cobalto y ópalo cálido combinados sin miedo.
+              </div>
+            </li>
+            <li>
+              <span class="list-bullet bg-lilac"></span>
+              <div>
+                <strong>Packaging kraft &amp; ciruela numerado:</strong> cada lámpara se entrega en caja serigrafiada con ficha de colección individual (Pieza N° / 50).
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- TARJETAS APILADAS ESTILO IDENTIDAD GRÁFICA -->
+        <div class="cards-fan">
+          <div class="id-card card-plum">
+            <div class="id-card-logo">ÁTOMO <span>ESTUDIO DE LUZ 3D</span></div>
+            <div class="id-card-claim">Color,<br />switched on</div>
+          </div>
+
+          <div class="id-card card-cream">
+            <div class="id-card-logo">ÁTOMO <span>ESTUDIO DE LUZ 3D</span></div>
+            <div class="id-card-claim">Color,<br />switched on</div>
+          </div>
+
+          <div class="id-card card-vermilion">
+            <div class="id-card-logo">ÁTOMO <span>ESTUDIO DE LUZ 3D</span></div>
+            <div class="id-card-claim">Color,<br />switched on</div>
+          </div>
+
+          <div class="id-card card-lime">
+            <div class="id-card-logo">ÁTOMO <span>ESTUDIO DE LUZ 3D</span></div>
+            <div class="id-card-claim">Color,<br />switched on</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FICHAS TÉCNICAS COMPARATIVAS -->
+  <section id="fichas" class="specs-section">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <span class="eyebrow">ESPECIFICACIONES · COLECCIÓN 01</span>
+          <h2 class="section-title">Fichas técnicas de taller</h2>
+        </div>
+        <a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Quisiera%20recibir%20el%20cat%C3%A1logo%20con%20precios%20de%20la%20Colecci%C3%B3n%2001." target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+          Solicitar lista de precios
+        </a>
+      </div>
+
+      <div class="blueprint-table-wrap">
+        <table class="blueprint-table">
+          <thead>
+            <tr>
+              <th>CÓDIGO</th>
+              <th>MODELO</th>
+              <th>TIPOLOGÍA</th>
+              <th>DIMENSIONES</th>
+              <th>COMBINACIÓN</th>
+              <th>ACCIÓN</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="mono">[ATM-001]</td>
+              <td><strong>Porcini</strong></td>
+              <td>Mesa / Velador</td>
+              <td class="mono">AL 32 × Ø 24 cm</td>
+              <td><span class="swatch" style="background:#FF6B1A;"></span> Ámbar + Naranja Porcini</td>
+              <td><a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Consulto%20por%20Porcini%20%5BATM-001%5D" target="_blank" rel="noopener noreferrer" class="table-link">Pedir →</a></td>
+            </tr>
+            <tr>
+              <td class="mono">[ATM-002]</td>
+              <td><strong>Órbita</strong></td>
+              <td>Colgante</td>
+              <td class="mono">AL 20 × Ø 34 cm</td>
+              <td><span class="swatch" style="background:#D4F01E;"></span> Verde Lima + Negro Mate</td>
+              <td><a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Consulto%20por%20%C3%93rbita%20%5BATM-002%5D" target="_blank" rel="noopener noreferrer" class="table-link">Pedir →</a></td>
+            </tr>
+            <tr>
+              <td class="mono">[ATM-003]</td>
+              <td><strong>Saturno</strong></td>
+              <td>Colgante 3 niveles</td>
+              <td class="mono">AL 25 × Ø 38 cm</td>
+              <td><span class="swatch" style="background:#FF3B1F;"></span> Rojo Bermellón + Textil Negro</td>
+              <td><a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Consulto%20por%20Saturno%20%5BATM-003%5D" target="_blank" rel="noopener noreferrer" class="table-link">Pedir →</a></td>
+            </tr>
+            <tr>
+              <td class="mono">[ATM-004]</td>
+              <td><strong>Gemini</strong></td>
+              <td>Mesa / Velador</td>
+              <td class="mono">AL 28 × Ø 26 cm</td>
+              <td><span class="swatch" style="background:#FF9E1B;"></span> Mandarina Solar Monocromo</td>
+              <td><a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Consulto%20por%20Gemini%20%5BATM-004%5D" target="_blank" rel="noopener noreferrer" class="table-link">Pedir →</a></td>
+            </tr>
+            <tr>
+              <td class="mono">[ATM-005]</td>
+              <td><strong>Nimbo</strong></td>
+              <td>Mesa / Velador</td>
+              <td class="mono">AL 24 × Ø 30 cm</td>
+              <td><span class="swatch" style="background:#2454FF;"></span> Ópalo Estriado + Azul Cobalto</td>
+              <td><a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Consulto%20por%20Nimbo%20%5BATM-005%5D" target="_blank" rel="noopener noreferrer" class="table-link">Pedir →</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO & CTA WHATSAPP -->
+  <section id="contacto" class="contact-section">
+    <div class="container">
+      <div class="contact-box">
+        <div class="contact-main">
+          <span class="eyebrow">ENCONTRANOS · PEDIDOS DIRECTOS</span>
+          <h2 class="contact-title">Encendé tu próximo proyecto con <span class="highlight-lime">ÁTOMO</span></h2>
+          <p class="contact-sub">
+            Producción a pedido y ediciones limitadas de color. Escribinos directo por WhatsApp para coordinar combinaciones, tiempos de entrega y envíos.
+          </p>
+          <a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Quiero%20hacer%20una%20consulta%20sobre%20sus%20l%C3%A1mparas%203D." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-giant">
+            <span>Iniciar chat en WhatsApp</span>
+            <span class="wa-number">+54 9 221 419 0996</span>
+          </a>
+        </div>
+
+        <div class="contact-channels">
+          <a href="https://wa.me/5492214190996" target="_blank" rel="noopener noreferrer" class="channel-card">
+            <span class="channel-label">WHATSAPP / TELÉFONO</span>
+            <strong class="channel-value">221 419 0996</strong>
+            <span class="channel-action">Escribir ahora ↗</span>
+          </a>
+
+          <a href="https://instagram.com/atomo.luz" target="_blank" rel="noopener noreferrer" class="channel-card">
+            <span class="channel-label">INSTAGRAM OFICIAL</span>
+            <strong class="channel-value">@atomo.luz</strong>
+            <span class="channel-action">Ver feed y reels ↗</span>
+          </a>
+
+          <a href="mailto:atomo.color@gmail.com" class="channel-card">
+            <span class="channel-label">CORREO ELECTRÓNICO</span>
+            <strong class="channel-value">atomo.color@gmail.com</strong>
+            <span class="channel-action">Enviar consulta ↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">ÁTOMO</span>
+        <span class="footer-claim">Color, switched on.</span>
+      </div>
+      <div class="footer-meta">
+        <span>Lámparas de diseño impresas en 3D · Mid century en clave dopamina</span>
+        <span>La Plata, Buenos Aires · © 2026 ÁTOMO Estudio de Luz</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/5492214190996?text=Hola%20%C3%81TOMO!%20Vengo%20desde%20la%20web%20y%20quiero%20consultar%20por%20una%20l%C3%A1mpara." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Contactar por WhatsApp">
+    <span class="wa-pulse"></span>
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.588 4.46 1.706 6.404L3.1 28.8l6.564-1.722a12.74 12.74 0 0 0 6.34 1.682h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.4c-1.916 0-3.794-.516-5.432-1.488l-.39-.232-3.896 1.022 1.04-3.798-.254-.404a10.614 10.614 0 0 1-1.628-5.66c0-5.868 4.774-10.64 10.644-10.64 2.842 0 5.514 1.108 7.522 3.118a10.573 10.573 0 0 1 3.116 7.526c0 5.868-4.774 10.636-10.642 10.636zm5.838-7.97c-.32-.16-1.892-.934-2.186-1.04-.294-.108-.508-.16-.72.16-.214.32-.826 1.04-1.014 1.254-.186.214-.374.24-.694.08-.32-.16-1.352-.498-2.574-1.588-.952-.85-1.594-1.898-1.78-2.218-.188-.32-.02-.494.14-.654.144-.144.32-.374.48-.56.16-.188.214-.32.32-.534.108-.214.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.294.32-1.12 1.094-1.12 2.668s1.146 3.094 1.306 3.308c.16.214 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.614-.092 1.892-.774 2.16-1.52.266-.748.266-1.388.186-1.52-.08-.134-.294-.214-.614-.374z"/>
+    </svg>
+    <span class="wa-float-label">WhatsApp</span>
+  </a>
+
+</body>
+</html>
